@@ -1,0 +1,26 @@
+<svg width="80" height="24" viewBox="0 0 80 24" xmlns="http://www.w3.org/2000/svg">
+    <!-- e-acte.ro - Logo Simplificat Extra Small - CORRECTED -->
+    <defs>
+        <linearGradient id="ss1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="ss2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Document simplu -->
+    <path d="M 2 4 L 2 20 L 8 20 L 8 13" stroke="url(#ss1)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <line x1="3.5" y1="7" x2="6.5" y2="7" stroke="url(#ss1)" stroke-width="1" opacity="0.6"/>
+    <line x1="3.5" y1="10" x2="6.5" y2="10" stroke="url(#ss1)" stroke-width="1" opacity="0.6"/>
+    
+    <!-- Avion simplificat -->
+    <path d="M 10 12 L 18 7 L 14 12 L 18 17 Z" fill="url(#ss2)" opacity="0.95"/>
+    
+    <!-- Text complet -->
+    <text x="22" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#1e293b">
+        e-acte.ro
+    </text>
+</svg>

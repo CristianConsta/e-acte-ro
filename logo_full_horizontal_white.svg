@@ -1,0 +1,35 @@
+<svg width="320" height="110" viewBox="0 0 320 110" xmlns="http://www.w3.org/2000/svg">
+    <!-- Concept 1: Avion de Hârtie Digital - WHITE VERSION - e-acte.ro -->
+    
+    <!-- Document se transformă în avion de hârtie -->
+    <!-- Partea de document -->
+    <path d="M 15 30 L 15 80 L 40 80 L 40 55" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9"/>
+    <line x1="20" y1="40" x2="35" y2="40" stroke="white" stroke-width="2" opacity="0.6"/>
+    <line x1="20" y1="48" x2="35" y2="48" stroke="white" stroke-width="2" opacity="0.6"/>
+    <line x1="20" y1="56" x2="32" y2="56" stroke="white" stroke-width="2" opacity="0.4"/>
+    
+    <!-- Tranziție cu pixeli/particule -->
+    <circle cx="42" cy="52" r="2" fill="white" opacity="0.7"/>
+    <circle cx="46" cy="48" r="1.5" fill="white" opacity="0.6"/>
+    <circle cx="44" cy="56" r="1.8" fill="white" opacity="0.5"/>
+    <rect x="48" y="50" width="3" height="3" fill="white" opacity="0.4"/>
+    <rect x="50" y="45" width="2" height="2" fill="white" opacity="0.5"/>
+    
+    <!-- Avionul de hârtie (digital) -->
+    <path d="M 55 50 L 75 40 L 65 50 L 75 60 Z" fill="#06b6d4" opacity="0.95"/>
+    <path d="M 55 50 L 65 50 L 75 40" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="none" opacity="0.9"/>
+    <path d="M 55 50 L 65 50 L 75 60" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="none" opacity="0.9"/>
+    
+    <!-- Traiectorie (linii de viteză) -->
+    <line x1="76" y1="45" x2="82" y2="43" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+    <line x1="76" y1="50" x2="85" y2="50" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="76" y1="55" x2="82" y2="57" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+    
+    <!-- Text -->
+    <text x="105" y="52" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="white">
+        e-acte
+    </text>
+    <text x="105" y="78" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="white" opacity="0.85">
+        .ro
+    </text>
+</svg>

@@ -1,0 +1,32 @@
+<svg width="280" height="90" viewBox="0 0 280 90" xmlns="http://www.w3.org/2000/svg">
+    <!-- e-acte.ro - Logo Monochrome Black -->
+    
+    <!-- Document -->
+    <path d="M 12 22 L 12 68 L 33 68 L 33 48" stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <line x1="16" y1="30" x2="29" y2="30" stroke="#1e293b" stroke-width="1.8" opacity="0.7"/>
+    <line x1="16" y1="37" x2="29" y2="37" stroke="#1e293b" stroke-width="1.8" opacity="0.7"/>
+    <line x1="16" y1="44" x2="27" y2="44" stroke="#1e293b" stroke-width="1.8" opacity="0.5"/>
+    
+    <!-- Particles -->
+    <circle cx="35" cy="45" r="1.8" fill="#1e293b" opacity="0.6"/>
+    <circle cx="38" cy="42" r="1.3" fill="#1e293b" opacity="0.5"/>
+    <rect x="40" y="44" width="2.5" height="2.5" fill="#1e293b" opacity="0.4"/>
+    
+    <!-- Plane -->
+    <path d="M 45 45 L 62 36 L 54 45 L 62 54 Z" fill="#1e293b" opacity="0.9"/>
+    <path d="M 45 45 L 54 45 L 62 36" stroke="white" stroke-width="1.3" stroke-linejoin="round" fill="none" opacity="0.7"/>
+    <path d="M 45 45 L 54 45 L 62 54" stroke="white" stroke-width="1.3" stroke-linejoin="round" fill="none" opacity="0.7"/>
+    
+    <!-- Speed lines -->
+    <line x1="63" y1="40" x2="68" y2="38" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+    <line x1="63" y1="45" x2="70" y2="45" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+    <line x1="63" y1="50" x2="68" y2="52" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+    
+    <!-- Text -->
+    <text x="85" y="46" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1e293b">
+        e-acte
+    </text>
+    <text x="85" y="66" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#64748b">
+        .ro
+    </text>
+</svg>

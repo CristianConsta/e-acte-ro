@@ -1,0 +1,42 @@
+<svg width="150" height="200" viewBox="0 0 150 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- e-acte.ro - Logo Vertical Stacked -->
+    <defs>
+        <linearGradient id="sv1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="sv2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Icon centered at top -->
+    <path d="M 30 25 L 30 75 L 55 75 L 55 52" stroke="url(#sv1)" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <line x1="37" y1="35" x2="48" y2="35" stroke="url(#sv1)" stroke-width="3" opacity="0.7"/>
+    <line x1="37" y1="45" x2="48" y2="45" stroke="url(#sv1)" stroke-width="3" opacity="0.7"/>
+    <line x1="37" y1="55" x2="45" y2="55" stroke="url(#sv1)" stroke-width="3" opacity="0.5"/>
+    
+    <!-- Particles -->
+    <circle cx="58" cy="48" r="3" fill="url(#sv2)" opacity="0.8"/>
+    <circle cx="63" cy="44" r="2.5" fill="url(#sv2)" opacity="0.7"/>
+    <rect x="66" y="48" width="4" height="4" fill="url(#sv2)" opacity="0.5"/>
+    
+    <!-- Plane -->
+    <path d="M 73 50 L 100 35 L 87 50 L 100 65 Z" fill="url(#sv2)" opacity="0.95"/>
+    <path d="M 73 50 L 87 50 L 100 35" stroke="white" stroke-width="2.5" stroke-linejoin="round" fill="none" opacity="0.9"/>
+    <path d="M 73 50 L 87 50 L 100 65" stroke="white" stroke-width="2.5" stroke-linejoin="round" fill="none" opacity="0.9"/>
+    
+    <!-- Speed lines -->
+    <line x1="101" y1="43" x2="108" y2="40" stroke="url(#sv2)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    <line x1="101" y1="50" x2="110" y2="50" stroke="url(#sv2)" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <line x1="101" y1="57" x2="108" y2="60" stroke="url(#sv2)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    
+    <!-- Text below icon -->
+    <text x="75" y="130" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#1e293b" text-anchor="middle">
+        e-acte
+    </text>
+    <text x="75" y="165" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="#64748b" text-anchor="middle">
+        .ro
+    </text>
+</svg>

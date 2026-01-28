@@ -1,0 +1,42 @@
+<svg width="200" height="70" viewBox="0 0 200 70" xmlns="http://www.w3.org/2000/svg">
+    <!-- e-acte.ro - Logo Compact Mobile -->
+    <defs>
+        <linearGradient id="mc1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="mc2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Document -->
+    <path d="M 10 15 L 10 55 L 25 55 L 25 38" stroke="url(#mc1)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <line x1="13" y1="22" x2="22" y2="22" stroke="url(#mc1)" stroke-width="1.5" opacity="0.6"/>
+    <line x1="13" y1="28" x2="22" y2="28" stroke="url(#mc1)" stroke-width="1.5" opacity="0.6"/>
+    <line x1="13" y1="34" x2="20" y2="34" stroke="url(#mc1)" stroke-width="1.5" opacity="0.4"/>
+    
+    <!-- Particles -->
+    <circle cx="27" cy="36" r="1.5" fill="url(#mc2)" opacity="0.7"/>
+    <circle cx="30" cy="33" r="1.2" fill="url(#mc2)" opacity="0.6"/>
+    <rect x="31" y="35" width="2" height="2" fill="url(#mc2)" opacity="0.5"/>
+    
+    <!-- Plane -->
+    <path d="M 35 35 L 48 27 L 42 35 L 48 43 Z" fill="url(#mc2)" opacity="0.9"/>
+    <path d="M 35 35 L 42 35 L 48 27" stroke="white" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity="0.8"/>
+    <path d="M 35 35 L 42 35 L 48 43" stroke="white" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity="0.8"/>
+    
+    <!-- Speed lines -->
+    <line x1="49" y1="31" x2="53" y2="30" stroke="url(#mc2)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+    <line x1="49" y1="35" x2="55" y2="35" stroke="url(#mc2)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <line x1="49" y1="39" x2="53" y2="40" stroke="url(#mc2)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+    
+    <!-- Text -->
+    <text x="68" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1e293b">
+        e-acte
+    </text>
+    <text x="68" y="53" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b">
+        .ro
+    </text>
+</svg>
